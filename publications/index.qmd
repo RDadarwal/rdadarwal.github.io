@@ -8,13 +8,13 @@ toc-location: right
 toc-title: "Sections"
 
 listing:
-  - id: featured
-    type: default
-    contents: featured.yml
-    sort: "date desc"
-    categories: false
-    fields: [image, date, title, subtitle, author, description]
-    filter-ui: false
+  #- id: featured
+  #  type: default
+  #  contents: featured.yml
+  #  sort: "date desc"
+  #  categories: false
+  #  fields: [image, date, title, subtitle, author, description]
+  #  filter-ui: false
 
   - id: journals
     type: table
