@@ -1,17 +1,110 @@
 ---
 title: "About"
+subtitle: "Neuroimaging · Quantitative MRI · Computational methods"
+description: "About Rakshit Dadarwal, a neuroimaging researcher developing and applying quantitative MRI methods to investigate brain anatomy, microstructure, and neurological disease."
+page-layout: article
+toc: true
+toc-depth: 2
 ---
 
-I'm Rakshit Dadarwal. My interests lie at the intersection of MRI and neuroscience.
+# Rakshit Dadarwal {.unnumbered}
 
-## Current work
+**Neuroimaging researcher | Quantitative MRI | Computational neuroimaging**
 
-_Add your verified present title, affiliation, and research direction._
+[GitHub](https://github.com/RDadarwal){.btn .btn-primary target="_blank" rel="noopener noreferrer"} [Google Scholar](https://scholar.google.com/citations?user=1jnx4GYAAAAJ){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"} [ORCID](https://orcid.org/0000-0003-3091-2580){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
 
-## Background
+## About me
 
-_Add education and prior positions with dates._
+I am a neuroimaging researcher interested in how magnetic resonance imaging (MRI) can reveal the structure and microstructure of the brain. My work combines the acquisition and analysis of multi-contrast MRI with computational methods to investigate tissue properties, brain anatomy, and neurological disease.
 
-## Contact
+My research has focused on imaging features related to myelin and iron using quantitative susceptibility mapping (QSM), diffusion MRI, magnetization transfer, and relaxation-based MRI measures. I am particularly interested in methods that integrate complementary imaging contrasts and translate quantitative measurements into meaningful insights about brain tissue.
 
-_Add your preferred public email, GitHub, ORCID and CV._
+Alongside methodological research in human and non-human primate imaging, my more recent collaborative publications have explored quantitative MRI in the context of autoimmune limbic encephalitis and other neurological conditions.
+
+<!-- Optional: Add your verified current position and institution here. -->
+<!-- **Current position:** [Your title], [Your institution], [City], Germany. -->
+
+## Research interests
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+### Quantitative MRI
+
+Quantitative susceptibility mapping, tissue contrast, relaxometry, diffusion MRI, and complementary MRI markers of brain microstructure.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Brain anatomy and atlases
+
+Multi-contrast anatomical templates, tissue segmentation, and comparative neuroimaging across human and non-human primate brains.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Neurological disease
+
+Imaging approaches to investigate structural and tissue changes associated with neuroinflammation, neurodegeneration, and other neurological disorders.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Reproducible computational methods
+
+Image-processing pipelines, quantitative analysis, research software, and practical tools for reproducible neuroimaging.
+:::
+:::
+
+## Academic background
+
+**PhD in Neuroimaging (2021)**  
+Georg-August University Göttingen and German Primate Center, Göttingen, Germany.
+
+My doctoral research explored multi-contrast MRI approaches for studying brain tissue properties, including myelin, iron, and anatomical differences in primate brains.
+
+**Earlier MRI research experience (2016)**  
+Medical Imaging Laboratory, Indian Institute of Technology Delhi, India.
+
+I worked on dynamic contrast-enhanced MRI (DCE-MRI) data analysis, including computational tools for quantitative imaging applications.
+
+## Selected research contributions
+
+### TQ-SILiCON: multi-contrast MRI fusion
+
+I developed and evaluated an approach combining quantitative susceptibility maps with T1-weighted images to improve the visualization and segmentation of brain tissue in primates and humans.
+
+[Read the paper](https://doi.org/10.1016/j.neuroimage.2022.119730){target="_blank" rel="noopener noreferrer"}
+
+### Primate brain atlases and quantitative imaging
+
+My work includes multi-contrast MRI templates of the cynomolgus macaque brain and comparative neuroimaging approaches for studying brain anatomy and microstructure.
+
+[See the ISMRM abstract](https://archive.ismrm.org/2021/1235.html){target="_blank" rel="noopener noreferrer"}
+
+### Diffusion MRI analysis
+
+I have developed and shared computational notebooks for diffusion MRI analyses, including DTI, DKI, NODDI, and constrained spherical deconvolution methods.
+
+[Explore the code](https://github.com/RDadarwal/Diffusion-MRI){target="_blank" rel="noopener noreferrer"}
+
+### MRI in clinical neuroscience
+
+My more recent collaborative work includes quantitative MRI studies in autoimmune limbic encephalitis, connecting advanced MRI measures to clinically relevant brain regions and tissue changes.
+
+[Read a recent paper](https://doi.org/10.1111/jon.70120){target="_blank" rel="noopener noreferrer"}
+
+## Technical expertise
+
+| Area | Methods and tools |
+|---|---|
+| **MRI techniques** | QSM, diffusion MRI, magnetization transfer, T1/T2 relaxometry, DCE-MRI |
+| **Programming** | Python, MATLAB, Bash, R, Git, LaTeX |
+| **Neuroimaging software** | MRtrix, FSL, ANTs, AFNI, FreeSurfer, Connectome Workbench |
+| **Research workflows** | Image processing, segmentation, brain atlases, quantitative analysis, reproducible pipelines |
+
+## Publications and scholarly profiles
+
+You can explore my peer-reviewed publications and conference contributions on the [Publications](../publications/index.qmd) page.
+
+- **GitHub:** [github.com/RDadarwal](https://github.com/RDadarwal)
+- **Google Scholar:** [View my publication profile](https://scholar.google.com/citations?user=1jnx4GYAAAAJ)
+- **ORCID:** [0000-0003-3091-2580](https://orcid.org/0000-0003-3091-2580)
+
+<!-- If you have a public professional email address, add a Contact section here. -->
