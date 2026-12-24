@@ -1,5 +1,6 @@
+
 ---
-title: "Publications"
+title: "Peer-Reviewed Publications"
 
 bibliography: publications.bib
 
@@ -13,6 +14,8 @@ filters:
 
 highlight-author: "Dadarwal"
 ---
+
+## Peer-Reviewed Publications
 
 ::: {#refs}
 :::
