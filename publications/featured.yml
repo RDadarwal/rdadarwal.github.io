@@ -1,0 +1,8 @@
+
+- title: "Your selected flagship publication"
+  subtitle: "Journal name"
+  date: 2025-01-01
+  author: "Dadarwal, R. and collaborators"
+  description: "A brief explanation of the research contribution."
+  image: "../assets/images/featured-research.png"
+  path: "https://doi.org/REPLACE-WITH-REAL-DOI"

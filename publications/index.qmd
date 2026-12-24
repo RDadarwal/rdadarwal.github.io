@@ -1,11 +1,60 @@
+
 ---
 title: "Publications"
-bibliography: publications.bib
-nocite: |
-  @*
+
+page-layout: full
+toc: true
+toc-location: right
+toc-title: "Sections"
+
+listing:
+  - id: featured
+    type: default
+    contents: featured.yml
+    sort: "date desc"
+    categories: false
+    fields: [image, date, title, subtitle, author, description]
+    filter-ui: false
+
+  - id: journals
+    type: table
+    contents: journals.yml
+    sort: "date desc"
+    date-format: "yyyy"
+    categories: false
+    fields: [date, title, subtitle, author]
+    field-display-names:
+      subtitle: "Journal"
+      author: "Authors"
+    page-size: 30
+    table-hover: true
+
+  - id: conferences
+    type: table
+    contents: conferences.yml
+    sort: "date desc"
+    date-format: "yyyy"
+    categories: false
+    fields: [date, title, subtitle, author, description]
+    field-display-names:
+      subtitle: "Conference"
+      author: "Authors"
+      description: "Presentation"
+    page-size: 30
+    table-hover: true
 ---
+
+## Featured Research
+
+::: {#featured}
+:::
 
 ## Peer-Reviewed Publications
 
-::: {#refs}
+::: {#journals}
+:::
+
+## Conference Abstracts and Presentations
+
+::: {#conferences}
 :::
