@@ -34,8 +34,35 @@
 - title: 'Toward next-generation primate neuroscience: A collaboration-based strategic plan for integrative neuroimaging'
   date: '2021-11-01'
   subtitle: Neuron
-  author: Milham, Michael, Petkov, Chris, Belin, Pascal, Ben Hamed, Suliann, Evrard, Henry, Fair, Damien, Fox, Andrew, Froudist-Walsh, Sean, Hayashi, Takuya, Kastner, Sabine, Klink, Chris, Majka, Piotr, Mars, Rogier, Messinger, Adam, Poirier, Colline, Schroeder, Charles, Shmuel, Amir, Silva, Afonso C., Vanduffel, Wim, Van Essen, David C., Wang, Zheng, Roe, Anna Wang, Wilke, Melanie, Xu, Ting, Aarabi, Mohammad Hadi, Adolphs, Ralph, Ahuja, Aarit, Alvand, Ashkan, Amiez, Celine, Autio, Joonas, Azadi, Reza, Baeg, Eunha, Bai, Ruiliang, Bao, Pinglei, Basso, Michele, Behel, Austin K., Bennett, Yvonne, Bernhardt, Boris, Biswal, Bharat, Boopathy, Sethu, Boretius, Susann, Borra, Elena, Boshra, Rober, Buffalo, Elizabeth, Cao, Long, Cavanaugh, James, Celine, Amiez, Chavez, Gianfranco, Chen, Li Min, Chen, Xiaodong, Cheng, Luqi, Chouinard-Decorte, Francois, Clavagnier, Simon, Cléry, Justine, Colcombe, Stan J., Conway, Bevil, Cordeau, Melina, Coulon, Olivier, Cui, Yue, Dadarwal, Rakshit, Dahnke, Rober
-    Desrochers, Theresa, Deying, Li, Dougherty, Kacie, Doyle, Hannah, Drzewiecki, Carly M., Duyck, Marianne, Arachchi, Wasana Ediri, Elorette, Catherine, Essamlali, Abdelhadi, Evans, Alan, Fajardo, Alfonso, Figueroa, Hector, Franco, Alexandre, Freches, Guilherme, Frey, Steve, Friedrich, Patrick, Fujimoto, Atsushi, Fukunaga, Masaki, Gacoin, Maeva, Gallardo, Guillermo, Gao, Lixia, Gao, Yang, Garside, Danny, Garza-Villarreal, Eduardo A., Gaudet-Trafit, Maxime, Gerbella, Marzio, Giavasis, Steven, Glen, Daniel, Ribeiro Gomes, Ana Rita, Torrecilla, Sandra Gonzalez, Gozzi, Alessandro, Gulli, Roberto, Haber, Suzanne, Hadj-Bouziane, Fadila, Fujimoto, Satoka Hashimoto, Hawrylycz, Michael, He, Quansheng, He, Ye, Heuer, Katja, Hiba, Bassem, Hoffstaedter, Felix, Hong, Seok-Jun, Hori, Yuki, Hou, Yujie, Howard, Amy, de la Iglesia-Vaya, Maria, Ikeda, Takuro, Jankovic-Rapan, Lucija, Jaramillo, Jorge, Jedema, Hank P., Jin, Hecheng, Jiang, Minqing, Jung, Benjamin, Kagan, Igor, Kahn, Itamar, Kiar, Gregory
-    Kikuchi, Yuki, Kilavik, Bjørg, Kimura, Nobuyuki, Klatzmann, Ulysse, Kwok, Sze Chai, Lai, Hsin-Yi, Lamberton, Franck, Lehman, Julia, Li, Pengcheng, Li, Xinhui, Li, Xinjian, Liang, Zhifeng, Liston, Conor, Little, Roger, Liu, Cirong, Liu, Ning, Liu, Xiaojin, Liu, Xinyu, Lu, Haidong, Loh, Kep Kee, Madan, Christopher, Magrou, Loïc, Margulies, Daniel, Mathilda, Froesel, Mejia, Sheyla, Meng, Yao, Menon, Ravi, Meunier, David, Mitchell, A. J., Mitchell, Anna, Murphy, Aidan, Mvula, Towela, Ortiz-Rios, Michael, Ortuzar Martinez, Diego Emanuel, Pagani, Marco, Palomero-Gallagher, Nicola, Pareek, Vikas, Perkins, Pierce, Ponce, Fernanda, Postans, Mark, Pouget, Pierre, Qian, Meizhen, Ramirez, Julian “Bene”, Raven, Erika, Restrepo, Isabel, Rima, Samy, Rockland, Kathleen, Rodriguez, Nadira Yusif, Roger, Elise, Hortelano, Eduardo Rojas, Rosa, Marcello, Rossi, Andrew, Rudebeck, Peter, Russ, Brian, Sakai, Tomoko, Saleem, Kadharbatcha S., Sallet, Jerome, Sawiak, Stephen, Schaeffer, David, Schwiedrzik, C
-    M., Seidlitz, Jakob, Sein, Julien, Sharma, Jitendra, Shen, Kelly, Sheng, Wei-an, Shi, Neo Sunhang, Shim, Won Mok, Simone, Luciano, Sirmpilatze, Nikoloz, Sivan, Virginie, Song, Xiaowei, Tanenbaum, Aaron, Tasserie, Jordy, Taylor, Paul, Tian, Xiaoguang, Toro, Roberto, Trambaiolli, Lucas, Upright, Nick, Vezoli, Julien, Vickery, Sam, Villalon, Julio, Wang, Xiaojie, Wang, Yufan, Weiss, Alison R., Wilson, Charlie, Wong, Ting-Yat, Woo, Choong-Wan, Wu, Bichan, Xiao, Du, Xu, Augix Guohua, Xu, Dongrong, Xufeng, Zhou, Yacoub, Essa, Ye, Ningrong, Ying, Zhang, Yokoyama, Chihiro, Yu, Xiongjie, Yue, Shasha, Yuheng, Lu, Yumeng, Xin, Zaldivar, Daniel, Zhang, Shaomin, Zhao, Yuguang, and Zuo, Zhanguang
+  author: Milham, Michael, ..., Dardawal, Rakshit, ...
   doi: 10.1016/j.neuron.2021.10.015
+  path: https://doi.org/10.1016/j.neuron.2021.10.015
+  citation_key: milham_toward_2021
+- title: Inducing sterile pyramidal neuronal death in mice to model distinct aspects of gray matter encephalitis
+  date: '2021-07-01'
+  subtitle: Acta Neuropathologica Communications
+  author: Wilke, Justus B. H., Hindermann, Martin, Moussavi, Amir, Butt, Umer Javed, Dadarwal, Rakshit, Berghoff, Stefan A., Sarcheshmeh, Aref Kalantari, Ronnenberg, Anja, Zihsler, Svenja, Arinrad, Sahab, Hardeland, Rüdiger, Seidel, Jan, Lühder, Fred, Nave, Klaus-Armin, Boretius, Susann, and Ehrenreich, Hannelore
+  doi: 10.1186/s40478-021-01214-6
+  path: https://doi.org/10.1186/s40478-021-01214-6
+  citation_key: wilke_inducing_2021
+- title: Increased Callosal Connectivity in Reeler Mice Revealed by Brain-Wide Input Mapping of VIP Neurons in Barrel Cortex
+  date: '2021-03-01'
+  subtitle: Cerebral Cortex
+  author: Hafner, Georg, Guy, Julien, Witte, Mirko, Truschow, Pavel, Rüppel, Alina, Sirmpilatze, Nikoloz, Dadarwal, Rakshit, Boretius, Susann, and Staiger, Jochen F
+  doi: 10.1093/cercor/bhaa280
+  path: https://doi.org/10.1093/cercor/bhaa280
+  citation_key: hafner_increased_2021
+- title: A collaborative resource platform for non-human primate neuroimaging
+  date: '2021-02-01'
+  subtitle: NeuroImage
+  author: Messinger, Adam, Sirmpilatze, Nikoloz, Heuer, Katja, Loh, Kep Kee, Mars, Rogier B., Sein, Julien, Xu, Ting, Glen, Daniel, Jung, Benjamin, Seidlitz, Jakob, Taylor, Paul, Toro, Roberto, Garza-Villarreal, Eduardo A., Sponheim, Caleb, Wang, Xindi, Benn, R. Austin, Cagna, Bastien, Dadarwal, Rakshit, Evrard, Henry C., Garcia-Saldivar, Pamela, Giavasis, Steven, Hartig, Renée, Lepage, Claude, Liu, Cirong, Majka, Piotr, Merchant, Hugo, Milham, Michael P., Rosa, Marcello G. P., Tasserie, Jordy, Uhrig, Lynn, Margulies, Daniel S., and Klink, P. Christiaan
+  doi: 10.1016/j.neuroimage.2020.117519
+  path: https://doi.org/10.1016/j.neuroimage.2020.117519
+  citation_key: messinger_collaborative_2021
+- title: Lack of astrocytes hinders parenchymal oligodendrocyte precursor cells from reaching a myelinating state in osmolyte-induced demyelination
+  date: '2020-12-01'
+  subtitle: Acta Neuropathologica Communications
+  author: Lohrberg, Melanie, Winkler, Anne, Franz, Jonas, van der Meer, Franziska, Ruhwedel, Torben, Sirmpilatze, Nikoloz, Dadarwal, Rakshit, Handwerker, Ronja, Esser, Daniel, Wiegand, Kerstin, Hagel, Christian, Gocht, Andreas, König, Fatima Barbara, Boretius, Susann, Möbius, Wiebke, Stadelmann, Christine, and Barrantes-Freer, Alonso
+  doi: 10.1186/s40478-020-01105-2
+  path: https://doi.org/10.1186/s40478-020-01105-2
+  citation_key: lohrberg_lack_2020
