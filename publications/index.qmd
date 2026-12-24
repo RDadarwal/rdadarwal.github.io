@@ -1,11 +1,19 @@
 ---
-title: "Conference Abstracts"
-bibliography: conferences.bib
+title: "Publications"
+filters:
+  - citetools
+bibliography_journals: publications/publications.bib
+bibliography_conferences: publications/conferences.bib
 nocite: |
   @*
 ---
 
+## Peer-Reviewed Publications
+
+::: {#refs_journals}
+:::
+
 ## Conference Abstracts
 
-::: {#refs}
+::: {#refs_conferences}
 :::
