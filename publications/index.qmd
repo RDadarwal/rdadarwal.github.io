@@ -1,0 +1,13 @@
+---
+title: "Publications"
+---
+
+_Replace this starter with an up-to-date, verified publication list. Keep journal papers, conference abstracts, and posters distinguishable._
+
+## Selected papers
+
+_Add 3–5 representative citations with DOI and PDF links._
+
+## Complete list
+
+_Add the remaining entries, grouped by year._

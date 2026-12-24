@@ -1,0 +1,20 @@
+---
+title: "SILiCON"
+subtitle: "Research project — content draft"
+---
+
+## Overview
+
+_Describe the scientific motivation and the method in 2–3 short paragraphs._
+
+## Scientific approach
+
+_Insert your own appropriately licensed MRI comparison image here._
+
+## My contribution
+
+_List your contribution precisely._
+
+## Publications and code
+
+_Add verified paper, DOI, and repository links._

@@ -1,0 +1,10 @@
+---
+title: "Projects"
+---
+
+Explore a selection of research and software projects.
+
+- [SILiCON](silicon/index.qmd) — MRI contrast methods
+- [dpzCyno](dpzcyno/index.qmd) — macaque brain atlas
+
+_Add other projects after reviewing the current site and confirming links._

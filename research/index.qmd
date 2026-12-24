@@ -1,0 +1,17 @@
+---
+title: "Research"
+---
+
+My interests span quantitative MRI, brain microstructure, anatomical atlases, and computational neuroimaging.
+
+## Quantitative MRI
+
+_Add a short, current explanation of your research, with 1–2 own figures._
+
+## Brain atlases
+
+_Describe your work on multi-contrast atlases and related resources._
+
+## Computational methods
+
+_Describe methods and software you have developed or contributed to._

@@ -1,0 +1,17 @@
+---
+title: "About"
+---
+
+I'm Rakshit Dadarwal. My interests lie at the intersection of MRI and neuroscience.
+
+## Current work
+
+_Add your verified present title, affiliation, and research direction._
+
+## Background
+
+_Add education and prior positions with dates._
+
+## Contact
+
+_Add your preferred public email, GitHub, ORCID and CV._

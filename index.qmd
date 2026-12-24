@@ -1,0 +1,84 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero-wrap}
+::: {.hero-copy}
+<span class="eyebrow">NEUROIMAGING · QUANTITATIVE MRI · COMPUTATIONAL METHODS</span>
+
+# Understanding the brain through advanced MRI.
+
+I'm Rakshit Dadarwal. My research interests include quantitative magnetic resonance imaging, brain anatomy, and computational methods for neuroimaging.
+
+[Explore my research](research/index.qmd){.btn .btn-primary} [See projects](projects/index.qmd){.btn .btn-outline-secondary}
+:::
+
+::: {.hero-visual}
+::: {.scan-motif}
+::: {.scan-ring}
+:::
+::: {.scan-ring .ring-two}
+:::
+::: {.scan-core}
+MRI
+:::
+:::
+<span class="motif-caption">Your research image goes here</span>
+:::
+:::
+
+::: {.section-inner}
+## Research areas
+
+::: {.feature-grid}
+::: {.feature-card}
+<span class="eyebrow">01</span>
+
+### Quantitative MRI
+
+Understanding MRI tissue contrast and brain microstructure.
+:::
+::: {.feature-card}
+<span class="eyebrow">02</span>
+
+### Brain atlases
+
+Templates and resources for multi-contrast neuroimaging.
+:::
+::: {.feature-card}
+<span class="eyebrow">03</span>
+
+### Computational methods
+
+Reproducible scientific software and imaging pipelines.
+:::
+:::
+
+## Selected projects
+
+::: {.project-grid}
+::: {.project-card}
+<div class="project-visual visual-teal">MRI METHODS</div>
+
+### [SILiCON](projects/silicon/index.qmd)
+
+Explore synthetic MRI contrast generation. *Replace with your verified project description.*
+:::
+::: {.project-card}
+<div class="project-visual visual-violet">BRAIN ATLASES</div>
+
+### [dpzCyno](projects/dpzcyno/index.qmd)
+
+Explore the macaque neuroimaging atlas. *Replace with your verified project description.*
+:::
+:::
+
+## Publications
+
+A selection of papers and scientific outputs. [View publications](publications/index.qmd).
+
+## About and contact
+
+Read [my background](about/index.qmd). Add your verified contact details, current affiliation, academic profiles, and updated CV before launch.
+:::

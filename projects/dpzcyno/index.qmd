@@ -1,0 +1,20 @@
+---
+title: "dpzCyno"
+subtitle: "Research project — content draft"
+---
+
+## Overview
+
+_Describe the atlas and its scientific purpose._
+
+## Examples
+
+_Add a representative atlas figure from your own work._
+
+## My contribution
+
+_Describe your contribution._
+
+## Resources
+
+_Add verified references, data, and code links._

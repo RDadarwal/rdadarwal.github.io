@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Rakshit Dadarwal"
+  description: "Research in quantitative MRI and computational neuroimaging"
+  navbar:
+    title: "Rakshit Dadarwal"
+    left:
+      - text: "Research"
+        href: research/index.qmd
+      - text: "Projects"
+        href: projects/index.qmd
+      - text: "Publications"
+        href: publications/index.qmd
+      - text: "About"
+        href: about/index.qmd
+  page-footer:
+    left: "© Rakshit Dadarwal"
+    right: "Built with Quarto"
+  search: true
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [darkly, styles/dark.scss]
+    css: styles/custom.css
+    toc: false
+    smooth-scroll: true
+
+execute:
+  enabled: false
