@@ -2,4 +2,6 @@
   date: {2022-11-02}
   subtitle: "NeuroImage"
   author: "Dadarwal, R., Ortiz-Rios, M., and Boretius, S."
-  path: "https://www.sciencedirect.com/science/article/pii/S1053811922008515"
+  doi: "10.1016/j.neuroimage.2022.119730"
+  #openalex: "https://openalex.org/W1234567890"
+  #description: 12
