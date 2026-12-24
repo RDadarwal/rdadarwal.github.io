@@ -44,10 +44,10 @@ listing:
     table-hover: true
 ---
 
-## Featured Research
+# ## Featured Research
 
-::: {#featured}
-:::
+#::: {#featured}
+#:::
 
 ## Peer-Reviewed Publications
 
