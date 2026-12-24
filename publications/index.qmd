@@ -1,13 +1,13 @@
 ---
 title: "Publications"
+bibliography: publications.bib
+nocite: |
+  @*
 ---
 
-_Replace this starter with an up-to-date, verified publication list. Keep journal papers, conference abstracts, and posters distinguishable._
+Here is a list of my research publications.
 
-## Selected papers
+## Publications
 
-_Add 3–5 representative citations with DOI and PDF links._
-
-## Complete list
-
-_Add the remaining entries, grouped by year._
+::: {#refs}
+:::
