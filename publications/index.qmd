@@ -1,8 +1,17 @@
 ---
 title: "Publications"
+
 bibliography: publications.bib
+
 nocite: |
   @*
+
+citeproc: false
+
+filters:
+  - michaelaye/highlight-author
+
+highlight-author: "Dadarwal"
 ---
 
 ::: {#refs}
