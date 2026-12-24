@@ -1,11 +1,11 @@
 ---
-title: "Publications"
-bibliography: publications.bib
+title: "Conference Abstracts"
+bibliography: conferences.bib
 nocite: |
   @*
 ---
 
-## Peer-Reviewed Publications
+## Conference Abstracts
 
 ::: {#refs}
 :::
