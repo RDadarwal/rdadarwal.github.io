@@ -5,7 +5,7 @@
 
 - title: "A Novel Approach in Parkinson's Disease Assessment using Quantitative MRI for Neuromelanin, QSM and χ-Separation"
   date: 2025-01-01
-  subtitle: "Annual Meeting of the International Society for Magnetic Resonance in Medicine — Hawaii, USA"
+  subtitle: "2025 ISMRM and ISMRT Annual Meeting and Exhibition — Hawaii, USA"
   author: "Dittrich, M. C., Moussavi, A., Dadarwal, R., Riedel, C. H., and Boretius, S."
   description: "Conference abstract"
   citation_key: "dittrich2025parkinsons"
@@ -19,59 +19,87 @@
 
 - title: "Quantitative Susceptibility Mapping of the Common Marmoset Brain at 9.4 T"
   date: 2024-01-01
-  subtitle: "Annual Meeting of the International Society for Magnetic Resonance in Medicine — Singapore"
+  subtitle: "2024 ISMRM and ISMRT Annual Meeting and Exhibition — Singapore"
   author: "Dadarwal, R. and Boretius, S."
   description: "Oral presentation"
   citation_key: "dadarwal2024marmosetqsm"
 
 - title: "Brain Morphometric Discrepancies between Cynomolgus and Rhesus Macaques"
   date: 2022-01-01
-  subtitle: "Joint Annual Meeting ISMRM–ESMRMB — London, England"
+  subtitle: "2022 Joint Annual Meeting ISMRM-ESMRMB and ISMRT 31st Annual Meeting — London, England"
   author: "Dadarwal, R. and Boretius, S."
   description: "Conference abstract"
   citation_key: "dadarwal2022macaquemorphometry"
 
 - title: "The Primate Corpus Callosum: Age-Related Differences in Morphology and Microstructure"
   date: 2022-01-01
-  subtitle: "Joint Annual Meeting ISMRM–ESMRMB — London, England"
+  subtitle: "2022 Joint Annual Meeting ISMRM-ESMRMB and ISMRT 31st Annual Meeting — London, England"
   author: "Dadarwal, R., Mylius, J., Moussavi, A., and Boretius, S."
   description: "Conference abstract"
   citation_key: "dadarwal2022corpuscallosum"
 
+- title: "Multi-contrast MRI Atlas of the Cynomolgus Macaque Brain"
+  date: 2021-01-01
+  subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
+  author: "Dadarwal, R. and Boretius, S."
+  description: "Conference abstract"
+  citation_key: "dadarwal2021a"
+
+- title: "Merging T1 weighted images with QSM provides a unique contrast for brain tissue segmentation in humans and non-human primates"
+  date: 2021-01-01
+  subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
+  author: "Dadarwal, R. and Boretius, S."
+  description: "Conference abstract"
+  citation_key: "dadarwal2021b"
+
+- title: "Brain aging in cynomolgus macaques and common marmosets explored by mapping the magnetic susceptibility and R2*"
+  date: 2021-01-01
+  subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
+  author: "Dadarwal, R., Mylius, J. and Boretius, S."
+  description: "Conference abstract"
+  citation_key: "dadarwal2021c"
+
+- title: "Mapping white matter bundle tracts and cortical myelin from multi-contrast imaging in the awake macaque monkey"
+  date: 2021-01-01
+  subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
+  author: "Dadarwal, R., Balezeau, F., Haag, M., Schmid, M. C., Boretius, S., and Ortiz-Rios, M."
+  description: "Conference abstract"
+  citation_key: "dadarwal2021d"
+
+- title: "A Method to Improve Automated Subject Specific Arterial Input Function for DCE-MRI and to Evaluate its Effect on Glioma Grading at 3T"
+  date: 2020-01-01
+  subtitle: "2020 ISMRM and SMRT Virtual Conference and Exhibition"
+  author: "Sasi, D., Manickam, S., Dadarwal, R., Gupta, R. K., and Singh, A."
+  description: "Conference abstract"
+  citation_key: "sasi2020dcemri"
+
 - title: "Multi-Contrast MRI Atlas of the Cynomolgus Macaque Brain"
   date: 2019-01-01
-  subtitle: "36th Annual Scientific Meeting of the European Society for Magnetic Resonance in Medicine and Biology — Rotterdam, Netherlands"
+  subtitle: "36th Annual Scientific Meeting of the ESMRMB — Rotterdam, Netherlands"
   author: "Dadarwal, R., Moussavi, A., and Boretius, S."
   description: "Oral presentation"
   citation_key: "dadarwal2019echotime"
 
 - title: "Quantitative Susceptibility Mapping of the Brain: A Comparative In Vivo Study of Humans and Nonhuman Primates"
   date: 2019-01-01
-  subtitle: "27th Annual Meeting of the International Society for Magnetic Resonance in Medicine — Montreal, Canada"
+  subtitle: "2019 ISMRM 27th Annual Meeting and Exhibition — Montreal, Canada"
   author: "Dadarwal, R., Hintz, L., Moussavi, A., and Boretius, S."
   description: "Conference abstract"
   citation_key: "dadarwal2019comparativeqsm"
 
 - title: "To Evaluate the Effect of Different Initial Guess Selection Approaches on Quantitative Analysis of DCE-MRI Data of Brain Tumor Patients"
   date: 2019-01-01
-  subtitle: "27th Annual Meeting of the International Society for Magnetic Resonance in Medicine — Montreal, Canada"
+  subtitle: "2019 ISMRM 27th Annual Meeting and Exhibition — Montreal, Canada"
   author: "Sasi, D., Manickam, S., Dadarwal, R., Debnath, A., Thakran, S., Gupta, R. K., and Singh, A."
   description: "Conference abstract"
   citation_key: "sasi2019dcemri"
 
 - title: "How Do Current Diffusion-Based MR Methods Reflect Hypomyelination? Comparison of Diffusion Tensor, Neurite Orientation Dispersion and Density, and Diffusion Kurtosis Imaging"
   date: 2018-01-01
-  subtitle: "Joint Annual Meeting ISMRM–ESMRMB — Paris, France"
+  subtitle: "2018 Joint Annual Meeting ISMRM-ESMRMB — Paris, France"
   author: "Dadarwal, R., Moussavi, A., Möbius, W., and Boretius, S."
   description: "Conference abstract"
   citation_key: "dadarwal2018hypomyelination"
-
-- title: "The Effects of b-Shell Selection on Estimation of Multi-Compartment Microscopic Diffusion Parameters"
-  date: 2017-01-01
-  subtitle: "34th Annual Scientific Meeting of the European Society for Magnetic Resonance in Medicine and Biology — Barcelona, Spain"
-  author: "Dadarwal, R., Moussavi, A., and Boretius, S."
-  description: "Conference abstract"
-  citation_key: "dadarwal2017bshell"
 
 - title: "Evaluating Effect of B1 Field Inhomogeneity on DCE-MRI Data Analysis of Brain Tumor Patients at 3T"
   date: 2017-01-01
