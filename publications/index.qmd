@@ -44,11 +44,6 @@ listing:
     table-hover: true
 ---
 
-# ## Featured Research
-
-#::: {#featured}
-#:::
-
 ## Peer-Reviewed Publications
 
 ::: {#journals}
