@@ -1,19 +1,11 @@
 ---
 title: "Publications"
-filters:
-  - citetools
-bibliography_journals: publications/publications.bib
-bibliography_conferences: publications/conferences.bib
+bibliography: publications.bib
 nocite: |
   @*
 ---
 
 ## Peer-Reviewed Publications
 
-::: {#refs_journals}
-:::
-
-## Conference Abstracts
-
-::: {#refs_conferences}
+::: {#refs}
 :::
