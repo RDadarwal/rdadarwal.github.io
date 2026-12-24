@@ -20,7 +20,7 @@ listing:
     type: table
     contents: journals.yml
     sort: "date desc"
-    date-format: "yyyy"
+    date-format: "YYYY"
     categories: false
     fields: [date, title, subtitle, author]
     field-display-names:
@@ -33,7 +33,7 @@ listing:
     type: table
     contents: conferences.yml
     sort: "date desc"
-    date-format: "yyyy"
+    date-format: "YYYY"
     categories: false
     fields: [date, title, subtitle, author, description]
     field-display-names:
