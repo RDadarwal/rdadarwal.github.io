@@ -54,7 +54,7 @@ listing:
 ::: {#journals}
 :::
 
-## Conference Abstracts and Presentations
+## Conference Abstracts
 
 ::: {#conferences}
 :::
