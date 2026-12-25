@@ -1,5 +1,13 @@
 ---
 title: "Projects"
+
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  grid-columns: 2
+  image-height: 200px
+  fields: [image, title, description]
+  sort: false
 ---
 
 Explore a selection of research and software projects.
