@@ -8,6 +8,7 @@
   subtitle: "2025 ISMRM and ISMRT Annual Meeting and Exhibition — Hawaii, USA"
   author: "Dittrich, M. C., Moussavi, A., Dadarwal, R., Riedel, C. H., and Boretius, S."
   description: "Power Pitch"
+  path: http://echo.ismrm.org/p/ISMRM2025/0585
   citation_key: "dittrich2025parkinsons"
 
 - title: "Developing a High-Resolution, Multi-Contrast Porcine Atlas"
@@ -22,6 +23,7 @@
   subtitle: "2024 ISMRM and ISMRT Annual Meeting and Exhibition — Singapore"
   author: "Dadarwal, R. and Boretius, S."
   description: "Oral"
+  path: http://echo.ismrm.org/p/ISMRM2024/1131
   citation_key: "dadarwal2024marmosetqsm"
 
 - title: "Brain Morphometric Discrepancies between Cynomolgus and Rhesus Macaques"
@@ -29,6 +31,7 @@
   subtitle: "2022 Joint Annual Meeting ISMRM-ESMRMB and ISMRT 31st Annual Meeting — London, England"
   author: "Dadarwal, R. and Boretius, S."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2022/2415
   citation_key: "dadarwal2022macaquemorphometry"
 
 - title: "The Primate Corpus Callosum: Age-Related Differences in Morphology and Microstructure"
@@ -36,6 +39,7 @@
   subtitle: "2022 Joint Annual Meeting ISMRM-ESMRMB and ISMRT 31st Annual Meeting — London, England"
   author: "Dadarwal, R., Mylius, J., Moussavi, A., and Boretius, S."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2022/1946
   citation_key: "dadarwal2022corpuscallosum"
 
 - title: "Multi-contrast MRI Atlas of the Cynomolgus Macaque Brain"
@@ -43,6 +47,7 @@
   subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
   author: "Dadarwal, R. and Boretius, S."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2021/1235
   citation_key: "dadarwal2021a"
 
 - title: "Merging T1 weighted images with QSM provides a unique contrast for brain tissue segmentation in humans and non-human primates"
@@ -50,6 +55,7 @@
   subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
   author: "Dadarwal, R. and Boretius, S."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2021/1248
   citation_key: "dadarwal2021b"
 
 - title: "Brain aging in cynomolgus macaques and common marmosets explored by mapping the magnetic susceptibility and R2*"
@@ -57,6 +63,7 @@
   subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
   author: "Dadarwal, R., Mylius, J. and Boretius, S."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2021/2560
   citation_key: "dadarwal2021c"
 
 - title: "Mapping white matter bundle tracts and cortical myelin from multi-contrast imaging in the awake macaque monkey"
@@ -64,6 +71,7 @@
   subtitle: "2021 ISMRM and ISMRT Annual Meeting and Exhibition"
   author: "Dadarwal, R., Balezeau, F., Haag, M., Schmid, M. C., Boretius, S., and Ortiz-Rios, M."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2021/4314
   citation_key: "dadarwal2021d"
 
 - title: "A Method to Improve Automated Subject Specific Arterial Input Function for DCE-MRI and to Evaluate its Effect on Glioma Grading at 3T"
@@ -71,6 +79,7 @@
   subtitle: "2020 ISMRM and SMRT Virtual Conference and Exhibition"
   author: "Sasi, D., Manickam, S., Dadarwal, R., Gupta, R. K., and Singh, A."
   description: "Digital Poster"
+  path: http://echo.ismrm.org/p/ISMRM2020/4799
   citation_key: "sasi2020dcemri"
 
 - title: "Multi-Contrast MRI Atlas of the Cynomolgus Macaque Brain"
@@ -85,6 +94,7 @@
   subtitle: "2019 ISMRM 27th Annual Meeting and Exhibition — Montreal, Canada"
   author: "Dadarwal, R., Hintz, L., Moussavi, A., and Boretius, S."
   description: "Poster"
+  path: http://echo.ismrm.org/p/ISMRM2019/4921
   citation_key: "dadarwal2019comparativeqsm"
 
 - title: "To Evaluate the Effect of Different Initial Guess Selection Approaches on Quantitative Analysis of DCE-MRI Data of Brain Tumor Patients"
@@ -92,6 +102,7 @@
   subtitle: "2019 ISMRM 27th Annual Meeting and Exhibition — Montreal, Canada"
   author: "Sasi, D., Manickam, S., Dadarwal, R., Debnath, A., Thakran, S., Gupta, R. K., and Singh, A."
   description: "Poster"
+  path: http://echo.ismrm.org/p/ISMRM2019/5061
   citation_key: "sasi2019dcemri"
 
 - title: "How Do Current Diffusion-Based MR Methods Reflect Hypomyelination? Comparison of Diffusion Tensor, Neurite Orientation Dispersion and Density, and Diffusion Kurtosis Imaging"
@@ -99,6 +110,7 @@
   subtitle: "2018 Joint Annual Meeting ISMRM-ESMRMB — Paris, France"
   author: "Dadarwal, R., Moussavi, A., Möbius, W., and Boretius, S."
   description: "Poster"
+  path: http://echo.ismrm.org/p/ISMRM2018/3219
   citation_key: "dadarwal2018hypomyelination"
 
 - title: "Evaluating Effect of B1 Field Inhomogeneity on DCE-MRI Data Analysis of Brain Tumor Patients at 3T"
@@ -106,4 +118,5 @@
   subtitle: "25th Annual Meeting of the International Society for Magnetic Resonance in Medicine — Honolulu, Hawaii"
   author: "Sengupta, A., Dadarwal, R., Gupta, R. K., and Singh, A."
   description: "Poster"
+  path: https://echo.ismrm.org/p/ISMRM2017/1430
   citation_key: "sengupta2017b1"
